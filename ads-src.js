@@ -3,7 +3,7 @@
 (function () {
   var p = new URLSearchParams(location.search);
   if (p.get('src') !== 'gads') return;
-  var kampagnen = { '24367951634': 'Weihnachten 2026', '24362910684': 'Silvester & Neujahr' };
+  var kampagnen = { '24367951634': 'Weihnachten 2026', '24362910684': 'Silvester & Neujahr', '24531481600': 'Buchungen 2027' };
   var typen = { p: 'passende Wortgruppe', e: 'genau passend', b: 'weitgehend passend' };
   var felder = {
     'Herkunft': 'Google Ads',
@@ -23,8 +23,11 @@
         i.value = felder[name];
       });
     });
-    document.querySelectorAll('a[href^="contact-de.html"], a[href^="contact.html"]').forEach(function (a) {
+    /* Die Angaben wandern beim Klick auf andere Seiten dieser Website in der Adresse mit,
+       damit sie auch dann im Formular ankommen, wenn man sich erst umschaut. */
+    document.querySelectorAll('a[href]').forEach(function (a) {
       var h = a.getAttribute('href');
+      if (!/^[a-z0-9\-]+\.html(\?|#|$)/i.test(h)) return;
       if (h.indexOf('src=gads') > -1) return;
       var parts = h.split('#');
       a.setAttribute('href', parts[0] + (parts[0].indexOf('?') > -1 ? '&' : '?') + qs + (parts[1] ? '#' + parts[1] : ''));
