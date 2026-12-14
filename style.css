@@ -510,3 +510,12 @@ main .center.wide>p,main .feature p{align-self:stretch;margin-left:auto;margin-r
   line-height:1;letter-spacing:.03em;color:rgba(244,236,216,.62);text-shadow:0 1px 3px rgba(0,0,0,.85);
   pointer-events:none;white-space:nowrap}
 .hero>.credit{position:absolute;right:12px;bottom:10px}
+
+/* ---- Cookie-Hinweis ---- */
+.cc{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);z-index:90;
+  width:min(640px,calc(100% - 28px));background:rgba(10,15,12,.97);border:1px solid var(--gold);
+  border-radius:2px;padding:22px 26px;box-shadow:0 10px 40px rgba(0,0,0,.55)}
+.cc-text{font-size:16px;line-height:1.6;color:var(--muted);text-align:justify;hyphens:none;-webkit-hyphens:none}
+.cc-btns{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-top:16px}
+.cc-btns .btn{min-width:170px;justify-content:center}
+@media (max-width:520px){.cc{padding:18px 18px}.cc-btns .btn{flex:1 1 140px;min-width:0}}
