@@ -129,5 +129,9 @@ document.querySelector('.burger').addEventListener('click',function(){
 </script>
 <script src="ads-src.js" defer></script>
 <script src="consent.js" defer></script>
+<script>
+/* Anfrage von einer Kostüm-Unterseite: Stück in die Nachricht übernehmen */
+(function(){try{var st=new URLSearchParams(location.search).get('stueck');var m=document.getElementById('f-msg');if(st&&m&&!m.value){m.value='Hi Ley, I am interested in this piece from your costume collection: '+st.slice(0,120);}}catch(e){}})();
+</script>
 </body>
 </html>
