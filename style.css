@@ -577,3 +577,9 @@ main .center.wide>p,main .feature p{align-self:stretch;margin-left:auto;margin-r
 @media (max-width:700px){.lb-prev,.lb-next{font-size:54px;padding:8px}.lb-img{max-width:100vw}}
 body.lb-open{overflow:hidden}
 #kollektion,.kgroup{scroll-margin-top:110px}
+
+/* Kurzes Video auf Kostüm-Unterseiten (Hochformat, stumm in Schleife) */
+.pvid{max-width:min(400px,100%);margin:0 auto}
+.pvid .frame{display:block}
+.pvid .frame-in{display:block;aspect-ratio:9/16;height:auto;background:#000}
+.pvid video{width:100%;height:100%;object-fit:cover;display:block}
