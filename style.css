@@ -549,9 +549,12 @@ main .center.wide>p,main .feature p{align-self:stretch;margin-left:auto;margin-r
 .prod-text .prod-note{font-style:italic;font-size:16px;color:#a89773}
 .prod-text .btn-row{display:flex;justify-content:center;margin-top:10px}
 @media (min-width:761px){.prod-text p{text-align:justify;text-align-last:left}}
-.pgal{columns:4 230px;column-gap:clamp(14px,1.8vw,22px)}
+.pgal{display:flex;flex-wrap:wrap;justify-content:center;align-items:flex-start;gap:clamp(14px,1.8vw,22px)}
 .pg{display:block;cursor:zoom-in}
-.pgal .pg{break-inside:avoid;margin-bottom:clamp(14px,1.8vw,22px)}
+.pgal .pg{height:clamp(200px,27vw,340px);max-width:100%}
+.pgal .pg .frame{height:100%}
+.pgal .pg .frame-in{height:100%}
+.pgal .pg .frame-in img{height:100%;width:auto;max-width:100%;object-fit:contain}
 .pg .frame{display:block;transition:border-color .2s}
 .pg .frame-in{display:block;height:auto}
 .pg .frame-in img{height:auto;transition:transform .6s ease}
