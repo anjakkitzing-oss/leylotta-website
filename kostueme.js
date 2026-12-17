@@ -2,8 +2,8 @@
 (function () {
   var lb = document.querySelector('.lb'); if (!lb) return;
   var img = lb.querySelector('.lb-img'), cnt = lb.querySelector('.lb-count');
-  var links = [].slice.call(document.querySelectorAll('.pgal .pg'));
   var cover = document.querySelector('.prod-cover');
+  var links = (cover ? [cover] : []).concat([].slice.call(document.querySelectorAll('.pgal .pg')));
   var i = 0, last = null;
   function show(n) {
     i = (n + links.length) % links.length;
@@ -17,7 +17,6 @@
   }
   function close() { lb.hidden = true; document.body.classList.remove('lb-open'); img.src = ''; if (last) last.focus(); }
   links.forEach(function (a, n) { a.addEventListener('click', function (e) { e.preventDefault(); open(n, a); }); });
-  if (cover) cover.addEventListener('click', function (e) { e.preventDefault(); open(0, cover); });
   lb.querySelector('.lb-x').addEventListener('click', close);
   lb.querySelector('.lb-prev').addEventListener('click', function () { show(i - 1); });
   lb.querySelector('.lb-next').addEventListener('click', function () { show(i + 1); });
