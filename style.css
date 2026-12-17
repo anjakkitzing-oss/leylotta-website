@@ -578,8 +578,7 @@ main .center.wide>p,main .feature p{align-self:stretch;margin-left:auto;margin-r
 body.lb-open{overflow:hidden}
 #kollektion,.kgroup{scroll-margin-top:110px}
 
-/* Kurzes Video auf Kostüm-Unterseiten (Hochformat, stumm in Schleife) */
-.pvid{max-width:min(400px,100%);margin:0 auto}
-.pvid .frame{display:block}
-.pvid .frame-in{display:block;aspect-ratio:9/16;height:auto;background:#000}
-.pvid video{width:100%;height:100%;object-fit:cover;display:block}
+/* Kostüm-Unterseiten: kurze Filme nebeneinander */
+.vhead{margin-top:clamp(40px,6vw,70px)}
+.vrow{display:flex;flex-wrap:wrap;justify-content:center;gap:clamp(18px,2.4vw,30px);margin-bottom:clamp(30px,4vw,46px)}
+.vrow .screen.reel.portrait{max-width:340px;flex:1 1 260px}

@@ -35,9 +35,3 @@
     if (Math.abs(dx) > 45) show(dx < 0 ? i + 1 : i - 1);
   });
 })();
-
-/* Kostüm-Videos: bei „Bewegung reduzieren“ anhalten und Steuerung zeigen */
-(function () {
-  if (!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches)) return;
-  [].forEach.call(document.querySelectorAll('.pvid video'), function (v) { v.removeAttribute('autoplay'); v.pause(); v.controls = true; });
-})();
